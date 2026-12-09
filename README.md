@@ -24,7 +24,7 @@ Front-End Developer from Egypt. I build Arabic/English websites and online menus
 
 - Phone / WhatsApp: +20 102 177 1120
 - Email: osamaeslam483@gmail.com
-- LinkedIn: https://www.linkedin.com/in/islam-osama-9a1a6a384
+- LinkedIn: https://www.linkedin.com/in/eslam-o-0119242a6
 - Telegram: https://t.me/islam_osama24
 - Instagram: https://www.instagram.com/islam.osama.24
 - Facebook: https://web.facebook.com/eslam.osama.3532/
